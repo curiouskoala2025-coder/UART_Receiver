@@ -25,3 +25,5 @@ Rx_Store: the logic that, on every baud, latches in the new bit into the appropr
 RX.v: Instantiates the core components (Rx_Store, phaseShift, and ByteQueue), and routes the necessary internal wires between the modules!
 
 Let me know if you guys have any questions!!!
+
+Link to a quick (~10 minute) explainer of the Receiver module! https://youtu.be/QqFyvFVO37U
