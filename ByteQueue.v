@@ -1,4 +1,3 @@
-// For 12/24, can we work on resetting currPos, instantiating Q_full, and handling concurrent re/enWrites? Hopefully we can get this back! Thank you!
 module ByteQueue (
 input wire [7:0] in,
 input wire re,
